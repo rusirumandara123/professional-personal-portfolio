@@ -4,10 +4,15 @@ body{
 }
 
 header{
+    position: sticky;
+    top: 0;
+    z-index: 1000;
     display: flex;
     justify-content: space-between;
     align-items: center;
     padding: 20px 40px;
+
+     background-color: #0a0a0a;
 }
 
 .navi{
@@ -71,7 +76,7 @@ h2:hover{
     border-radius: 8px;
     display: inline-block;
     text-decoration: none;
-    transform: 0.3s ease;
+    transition: 0.3s ease;
     
 }
 
@@ -79,4 +84,53 @@ h2:hover{
     background-color: transparent;
     color: #39FF14;
     
+}
+
+#about{
+    display: flex;
+    justify-content: space-around;
+    flex-direction: row;
+    align-items: center;
+    min-height: 100vh;
+    width: 100%;
+    box-sizing: border-box;
+    text-align: center;
+    gap: 60px;
+    padding: 60px 8%;
+}
+
+.about-text{
+    max-width: 600px;
+    flex: 1;
+    min-width: 750px;
+    text-align: left;
+}
+
+#about h2{
+    color: #39FF14;
+    text-align: left;
+    font-size: 32px;
+}
+
+#about p{
+    color: lightgray;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+#about img{
+    width: 280px;
+    height: 280px;
+    object-fit: cover;
+    border-radius:50%;
+    border: none;
+    outline: none;
+    box-shadow: none;
+    transition: box-shadow 0.6s ease;
+    flex-shrink: 0;
+    
+}
+
+#about img:hover{
+    box-shadow: 0 0 20px 8px rgba(57, 255, 20, 0.6);
 }
