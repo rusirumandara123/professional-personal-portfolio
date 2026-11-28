@@ -107,27 +107,37 @@ h2:hover{
 
 .social-icons{
     display: flex;
+    justify-content: center;
+    align-items: center;
     gap: 20px;
     margin: 25px 0;
     
 }
 
-.social-icons img{
-    width: 45px;
-    height: 45px;
-    padding: 15px;
-    object-fit: contain;
-    cursor: pointer;
-    transition: 0.3s ease;
+.social-icons a {
+    width: 64px;
+    height: 64px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
     border: 2px solid #39FF14;
     border-radius: 50%;
-    filter:brightness(0) saturate(100%) invert(68%) sepia(100%) saturate(1000%) hue-rotate(60deg);
-    
+    transition: 0.3s ease;
 }
 
-.social-icons img:hover{
-    transform: scale(1.2);
-     box-shadow: 0 0 20px 8px rgba(57, 255, 20, 0.6);
+.social-icons img {
+    width: 30px;
+    height: 30px;
+    padding: 0;
+    object-fit: contain;
+    border: none;
+    filter: none;
+}
+
+
+.social-icons a:hover {
+    transform: scale(1.15);
+    box-shadow: 0 0 20px rgba(57,255,20,0.6);
 }
 
 .cv-button{
@@ -256,7 +266,7 @@ h2:hover{
     display: flex;
     justify-content: center;
     align-items: center;
-    gap: 22px;
+    gap: 30px;
     margin-top: 0;
 }
 
@@ -332,12 +342,12 @@ h2:hover{
     justify-content: center;
     align-items: center;
     gap: 6px;
-    margin-top: 42px;
+    margin-top: 55px;
 }
 
 .skills-dots button{
-    width: 5px;
-    height: 5px;
+    width: 7px;
+    height: 7px;
     padding: 0;
     border: none;
     border-radius: 10px;
@@ -347,7 +357,7 @@ h2:hover{
 }
 
 .skills-dots button.active{
-    width: 18px;
+    width: 28px;
     background: var(--skill-color, #39FF14);
     box-shadow: 0 0 8px var(--skill-color, #39FF14);
 }
@@ -385,9 +395,152 @@ h2:hover{
 }
 
 
+
+@media (min-width: 901px){
+
+    .skills-slider{
+        width: 100%;
+        max-width: 1250px;
+        margin: 0 auto;
+        justify-content: space-between;
+        gap: 30px;
+    }
+
+    .skills-container{
+        max-width: 900px;
+        gap: 16px;
+    }
+
+    .skills-card{
+        min-height: 65px;
+        padding: 15px 22px;
+        gap: 12px;
+        border-radius: 12px;
+    }
+
+    .skills-card img{
+        width: 28px;
+        height: 28px;
+    }
+
+    .skills-card h3{
+        font-size: 22px;
+    }
+
+    .skills-category h3{
+        font-size: 36px;
+    }
+
+    .nav-arrow{
+        width: 58px;
+        height: 58px;
+        font-size: 28px;
+    }
+}
+
+
+
 @media (max-width: 600px){
 
+    body{
+        overflow-x: hidden;
+    }
+
+
+    header{
+        flex-direction: column;
+        align-items: center;
+        padding: 12px 15px;
+        gap: 5px;
+    }
+
+    header h2{
+        font-size: 24px;
+        margin: 8px 0;
+    }
+
+    .navi{
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px;
+        padding: 8px 0;
+    }
+
+    .navi a{
+        font-size: 12px;
+    }
+
+    #home{
+        flex-direction: column;
+        justify-content: center;
+        text-align: center;
+        min-height: auto;
+        padding: 65px 7%;
+        gap: 35px;
+    }
+
+    .home-content{
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .home-content h1{
+        font-size: 38px;
+    }
+
+    .home-content h2{
+        font-size: 23px;
+    }
+
+    .home-content p{
+        font-size: 16px;
+        line-height: 1.7;
+    }
+
+    .social-icons{
+        justify-content: center;
+    }
+
+    .home-image{
+        width: 100%;
+    }
+
+    .home-image img{
+        width: 230px;
+        height: 230px;
+    }
+
+    #about{
+        flex-direction: column;
+        justify-content: center;
+        min-height: auto;
+        padding: 70px 7%;
+        gap: 35px;
+    }
+
+    .about-text{
+        width: 100%;
+        max-width: 100%;
+        text-align: left;
+    }
+
+    #about h2{
+        font-size: 30px;
+    }
+
+    #about p{
+        font-size: 16px;
+        line-height: 1.7;
+    }
+
+    #about img{
+        width: 220px;
+        height: 220px;
+    }
+
     #skills{
+        min-height: 100vh;
         padding: 55px 12px;
     }
 
@@ -404,13 +557,14 @@ h2:hover{
     }
 
     .skills-category h3{
-        font-size: 23px;
+        font-size: 22px;
     }
 
     .skills-slider{
         display: grid;
         grid-template-columns: 36px minmax(0, 1fr) 36px;
         gap: 8px;
+        align-items: center;
     }
 
     .skills-container{
@@ -423,14 +577,14 @@ h2:hover{
     }
 
     .skills-card{
-        min-height: 48px;
-        padding: 9px 12px;
-        gap: 8px;
+        min-height: 46px;
+        padding: 8px 11px;
+        gap: 7px;
     }
 
     .skills-card img{
-        width: 22px;
-        height: 22px;
+        width: 20px;
+        height: 20px;
     }
 
     .skills-card h3{
