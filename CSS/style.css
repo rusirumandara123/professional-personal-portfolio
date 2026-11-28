@@ -3,6 +3,10 @@ body{
     margin: 0;
 }
 
+html{
+    scroll-behavior: smooth;
+}
+
 header{
     position: sticky;
     top: 0;
@@ -131,7 +135,7 @@ h2:hover{
     background-color: #39FF14;
     color: black;
     text-decoration: none;
-    border-radius: 15%;
+    border-radius: 25%;
     font-weight: bold;
     transition: 0.3s ease;
 }
@@ -156,9 +160,8 @@ h2:hover{
 }
 
 .about-text{
-    max-width: 600px;
+    max-width: 750px;
     flex: 1;
-    min-width: 750px;
     text-align: left;
 }
 
@@ -189,4 +192,130 @@ h2:hover{
 
 #about img:hover{
     box-shadow: 0 0 20px 8px rgba(57, 255, 20, 0.6);
+}
+
+#skills{
+    min-height: 100vh;
+    padding: 80px 8%;
+    box-sizing: border-box;
+    text-align: center;
+    background: radial-gradient(circle,#10251b,
+        #0a0a0a 70%);
+}
+
+#skills h2{
+    color: #39FF14;
+    font-size: 55px;
+    margin-bottom: 10px;
+    text-decoration: underline;
+    text-decoration-color: white;
+    text-underline-offset: 10px;
+
+}
+
+#skills p{
+    color: lightgray;
+    font-size: 18px;
+    margin-top: 20px;
+}
+
+.skills-category{
+    margin-top: 30px;
+}
+
+.skills-category span{
+    color: #39FF14;
+    font-size: 18px;
+}
+
+.skills-category h3{
+    color: white;
+    font-size: 30px;
+    margin-top: 25px;
+}
+
+.category-line{
+    width: 100px;
+    height: 3px;
+    background-color: #39FF14;
+    margin: 15px auto 30px;
+    box-shadow: 0 0 10px #39FF14;
+}
+
+.skills-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.skills-card{
+    width: 240px;
+    height: 80px;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+    padding: 15px 25px;
+    gap: 15px;
+    box-sizing: border-box;
+    background: rgba(255,255,255,0.03);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 10px;
+    transition: all 0.3s ease
+}
+
+.skills-card:hover{
+    border-color: #39FF14;
+    box-shadow: 0 0 20px rgba(57,255,20,0.4);
+    background-color: rgba(57, 255, 20, 0.08);
+}
+
+.skills-card:hover img{
+    transform: scale(1.1);
+}
+
+.skills-card img{
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+    transition: transform 0.3s ease;
+}
+
+.skills-card h3{
+    color: lightgray;
+    font-size: 20px;
+    margin: 0;
+}
+
+.skills-card img:hover{
+    transform: scale(1.15);
+}
+
+.skills-slider{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.nav-arrow{
+    width: 50px;
+    height: 50px;
+    border: 1px solid #39FF14;
+    border-radius: 50%;
+    background-color: transparent;
+    color: #39FF14;
+    font-size: 25px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.nav-arrow:hover{
+    background-color: #39FF14;
+    color: black;
+    box-shadow: 0 0 2px #39FF14;
+    transform: scale(1.1);
 }
