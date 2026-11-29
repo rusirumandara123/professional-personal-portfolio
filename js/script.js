@@ -69,20 +69,15 @@ function displaySkills(){
         card.style.animationDelay = `${index * 0.06}s`;
 
         if(skillLogos[skill]){
-            const logo = document.createElement("img");
-            logo.src = skillLogos[skill];
-            logo.alt = skill +" logo";
-            if(skill ==="Github"){
-                logo.classList.add("github-logo");
-            }
+            
 
-            if(skill === "Networking"){
-                logo.classList.add("networking-logo");
-            }
+            const logo = document.createElement("span");
 
-             if(skill === "SQL"){
-                logo.classList.add("sql-logo");
-            }
+            logo.classList.add("skill-logo");
+
+            logo.style.maskImage = `url("${skillLogos[skill]}")`;
+            logo.style.webkitMaskImage = `url("${skillLogos[skill]}")`;
+
 
             card.appendChild(logo);
         }
