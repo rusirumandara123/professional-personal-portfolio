@@ -293,20 +293,72 @@ h2:hover{
     background: rgba(255,255,255,0.035);
     border: 1px solid rgba(255,255,255,0.04);
     border-radius: 8px;
-    transition: all 0.3s ease;
+    transition:
+        transform 0.35s ease,
+        border-color 0.8s ease,
+        box-shadow 0.8s ease,
+        background 0.35s ease;
     animation: skillAppear 0.35s ease both;
+    position: relative;
+    overflow: hidden;
+}
+
+
+.skills-card::before{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 50%;
+    height: 100%;
+
+    background: linear-gradient(
+        120deg,
+        transparent,
+        rgba(255,255,255,0.25),
+        transparent
+    );
+
+    transform: skewX(-25deg);
+    transition: left 0.8s ease;
+}
+
+.skills-card:hover::before{
+    animation: lightSweep 0.8s ease;
+    left: 150%;
 }
 
 .skills-card:hover{
-    border-color: var(--skill-color, #39FF14);
-    box-shadow: 0 0 15px color-mix(in srgb, var(--skill-color, #39FF14) 35%, transparent);
-    transform: translateY(-3px);
+    transform: translateY(-7px) scale(1.03);
+    border-color: var(--skill-color);
+    box-shadow:
+        0 0 25px color-mix(
+            in srgb,
+            var(--skill-color,) 65%,
+            transparent
+        );
+
+    background: color-mix(
+        in srgb,
+        var(--skill-color,) 8%,
+        transparent
+    );
+}
+
+
+.skills-card:hover img{
+    transform: rotate(360deg) scale(1.2);
+    filter: brightness(1.4) drop-shadow(
+        0 0 6px var(--skill-color)
+    );
 }
 
 .skills-card img{
     width: 20px;
     height: 20px;
     object-fit: contain;
+    transition: transform 0.8s ease, filter 0.4s ease;
+
 }
 
 .skills-card h3{
@@ -370,6 +422,44 @@ h2:hover{
     to{
         opacity: 1;
         transform: translateY(0);
+    }
+}
+
+@keyframes logoRotate{
+    from{
+        transform: rotate(0deg);
+    }
+    to{
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes cardGlow{
+    from{
+        box-shadow: 0 0 8px color-mix(
+            in srgb,
+            var(--skill-color) 20%,
+            transparent
+        );
+    }
+
+    to{
+        box-shadow: 0 0 25px color-mix(
+            in srgb,
+            var(--skill-color) 65%,
+            transparent
+        );
+    }
+}
+
+
+@keyframes lightSweep {
+    from{
+        left: -100%;
+    }
+
+    to{
+        left: 150%;
     }
 }
 
@@ -608,5 +698,9 @@ h2:hover{
 
 
 .networking-logo{
+    filter: brightness(0) invert(1);
+}
+
+.sql-logo{
     filter: brightness(0) invert(1);
 }

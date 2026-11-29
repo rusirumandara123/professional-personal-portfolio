@@ -4,7 +4,6 @@ const categoryNumber = document.querySelector(".skills-category span");
 const categorySection = document.querySelector(".skills-category");
 const skillsContainer = document.querySelector(".skills-container");
 const dotsContainer = document.querySelector(".skills-dots");
-const categoryLine = document.querySelector(".category-line");
 const nextButton = document.querySelectorAll(".nav-arrow")[1];
 const prevButton = document.querySelectorAll(".nav-arrow")[0];
 
@@ -21,7 +20,8 @@ const skillLogos = {
     "VS Code": "images/visual-studio-code.svg",
     "Linux": "images/linux-tux.svg",
     "Networking":"images/network.svg",
-    "Nmap":"images/nmap.svg"
+    "Nmap":"images/nmap.svg",
+    "SQL":"images/sql.svg"
 };
 
 const categories =[
@@ -58,6 +58,7 @@ const categories =[
 ];
 
 let currentIndex = 0;
+let categoryTimer;
 
 function displaySkills(){
     skillsContainer.innerHTML = "";
@@ -77,6 +78,10 @@ function displaySkills(){
 
             if(skill === "Networking"){
                 logo.classList.add("networking-logo");
+            }
+
+             if(skill === "SQL"){
+                logo.classList.add("sql-logo");
             }
 
             card.appendChild(logo);
@@ -110,9 +115,12 @@ function displayDots(){
 }
 
 function updateCategory(){
+
+
+    clearTimeout(categoryTimer);
     categorySection.classList.add("changing");
 
-    setTimeout(function(){
+    categoryTimer = setTimeout(function(){
         const category = categories[currentIndex];
 
         categoryTitle.textContent = category.title;
