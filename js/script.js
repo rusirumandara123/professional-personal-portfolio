@@ -19,7 +19,9 @@ const skillLogos = {
     "Git": "images/git.svg",
     "Github": "images/github-color.svg",
     "VS Code": "images/visual-studio-code.svg",
-    "Linux": "images/linux-tux.svg"
+    "Linux": "images/linux-tux.svg",
+    "Networking":"images/network.svg",
+    "Nmap":"images/nmap.svg"
 };
 
 const categories =[
@@ -69,6 +71,14 @@ function displaySkills(){
             const logo = document.createElement("img");
             logo.src = skillLogos[skill];
             logo.alt = skill +" logo";
+            if(skill ==="Github"){
+                logo.classList.add("github-logo");
+            }
+
+            if(skill === "Networking"){
+                logo.classList.add("networking-logo");
+            }
+
             card.appendChild(logo);
         }
 
