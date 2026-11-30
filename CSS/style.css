@@ -446,6 +446,40 @@ h2:hover{
     box-shadow: 0 0 8px var(--skill-color, #39FF14);
 }
 
+
+
+#projects{
+    min-height: 100vh;
+    padding: 65px 8%;
+    box-sizing: border-box;
+    text-align: center;
+    background-color:#0a0a0a ;
+}
+
+#projects h2{
+    color: #39FF14;
+    font-size: 55px;
+    text-decoration: underline;
+    text-underline-offset: 7px;
+    text-decoration-color: aliceblue;
+}
+
+#projects>p{
+    color:#aaa;
+    font-size: 18px;
+}
+
+.comming-soon h3{
+    color: #39FF14;
+    font-size: 40px;
+
+}
+
+.comming-soon p{
+    color: lightgray;
+    font-size: 18px;
+}
+
 @keyframes skillAppear{
     from{
         opacity: 0;
