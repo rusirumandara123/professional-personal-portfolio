@@ -8,20 +8,20 @@ const nextButton = document.querySelectorAll(".nav-arrow")[1];
 const prevButton = document.querySelectorAll(".nav-arrow")[0];
 
 const skillLogos = {
-    "JavaScript": "images/javascript.svg",
-    "Java": "images/java.svg",
-    "Python": "images/python.svg",
-    "C++": "images/c-plusplus.svg",
-    "HTML": "images/html-5.svg",
-    "CSS": "images/css-3.svg",
-    "MySQL": "images/mysql-icon.svg",
-    "Git": "images/git.svg",
-    "Github": "images/github-color.svg",
-    "VS Code": "images/visual-studio-code.svg",
-    "Linux": "images/linux-tux.svg",
-    "Networking":"images/network.svg",
-    "Nmap":"images/nmap.svg",
-    "SQL":"images/sql.svg"
+    "JavaScript": "Images/javascript.svg",
+    "Java": "Images/java.svg",
+    "Python": "Images/python.svg",
+    "C++": "Images/c-plusplus.svg",
+    "HTML": "Images/html-5.svg",
+    "CSS": "Images/css-3.svg",
+    "MySQL": "Images/mysql-icon.svg",
+    "Git": "Images/git.svg",
+    "Github": "Images/github-color.svg",
+    "VS Code": "Images/visual-studio-code.svg",
+    "Linux": "Images/linux-tux.svg",
+    "Networking":"Images/network.svg",
+    "Nmap":"Images/nmap.svg",
+    "SQL":"Images/sql.svg"
 };
 
 const categories =[
